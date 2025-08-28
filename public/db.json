@@ -1,0 +1,80 @@
+
+
+ {
+   "users": [
+     {
+       "id": "u_demo_admin",
+       "role": "admin",
+       "name": "GALA Admin",
+       "email": "admin@gala.local",
+       "phone": "+243000000000",
+       "password": "admin123",
+       "verified": true,
+       "createdAt": "2025-01-01T00:00:00.000Z"
+     },
+     {
+       "id": "u_demo_prod",
+       "role": "producer",
+       "name": "Producteur Démo",
+       "org": "Ferme Démo",
+       "email": "prod@gala.local",
+       "phone": "+243970000001",
+       "password": "prod12345",
+       "verified": true,
+       "address": "Goma",
+       "category": "jus",
+       "createdAt": "2025-01-01T00:00:00.000Z"
+     }
+   ],
+   "products": [
+     {
+       "id": "p1",
+       "ownerId": "u_demo_prod",
+       "name": "Jus d’Ananas",
+       "description": "Pur jus 100% naturel",
+       "ingredients": "Ananas, eau",
+       "transform": "artisanale",
+       "place": "Goma",
+       "status": "pending",
+       "createdAt": "2025-01-03T10:00:00.000Z"
+     },
+     {
+       "id": "p2",
+       "ownerId": "u_demo_prod",
+       "name": "Farine de Manioc",
+       "description": "Fine et tamisée",
+       "ingredients": "Manioc",
+       "transform": "semi-industrielle",
+       "place": "Goma",
+       "status": "certified",
+       "createdAt": "2025-01-05T09:00:00.000Z"
+     }
+   ],
+   "certifications": [
+     {
+       "id": "c1",
+       "productId": "p2",
+       "userId": "u_demo_prod",
+       "payload": {},
+       "status": "certified",
+       "history": [
+         { "at": "2025-01-05T09:05:00.000Z", "label": "Demande reçue" },
+         { "at": "2025-01-06T10:00:00.000Z", "label": "Contrôle initial" },
+         { "at": "2025-01-10T10:00:00.000Z", "label": "Vérification terrain" },
+         { "at": "2025-01-12T15:00:00.000Z", "label": "Certification accordée" }
+       ],
+       "updatedAt": "2025-01-12T15:00:00.000Z"
+     }
+   ],
+   "messages": [
+     { "id": "m1", "userId": "u_demo_prod", "from": "admin", "text": "Bienvenue sur GALA !", "at": "2025-01-02T12:00:00.000Z" }
+   ],
+   "sales": [
+     { "id": "s1", "userId": "u_demo_prod", "productId": "p2", "productName": "Farine de Manioc", "amount": 150 },
+     { "id": "s2", "userId": "u_demo_prod", "productId": "p2", "productName": "Farine de Manioc", "amount": 90 },
+     { "id": "s3", "userId": "u_demo_prod", "productId": "p1", "productName": "Jus d’Ananas", "amount": 60 }
+   ],
+   "notifications": [
+     { "id": "n1", "userId": "u_demo_prod", "type": "info", "text": "Votre produit Farine de Manioc est certifié.", "date": "2025-01-12T16:00:00.000Z", "read": false }
+   ]
+ }

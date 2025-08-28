@@ -1,0 +1,96 @@
+
+{
+  "categories": ["Produits GALA", "Produits partenaires", "Paniers thématiques"],
+  "products": [
+    {
+      "id": "gala-ju-001",
+      "name": "Jus d’Ananas 1L",
+      "price": 5.9,
+      "stock": 12,
+      "category": "Produits GALA",
+      "certified": true,
+      "rating": 4.6,
+      "origin": "Goma",
+      "producer": "Ferme Démo",
+      "tags": ["bio", "enfants"],
+      "image": "https://images.unsplash.com/photo-1553532435-93d532a45f24?q=80&w=1200&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1570158268183-d296b2892211?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1446822775955-c34f483baba1?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "description": "Jus 100% ananas pressé à froid.",
+      "ingredients": "Ananas 90%, eau 10%",
+      "reviews": [
+        { "author": "Safi", "stars": 5, "text": "Délicieux, mes enfants adorent." },
+        { "author": "Moise", "stars": 4, "text": "Très frais, un peu sucré." }
+      ]
+    },
+    {
+      "id": "gala-fa-001",
+      "name": "Farine de Manioc 1kg",
+      "price": 3.5,
+      "stock": 5,
+      "category": "Produits GALA",
+      "certified": true,
+      "rating": 4.8,
+      "origin": "Goma",
+      "producer": "Coopérative Kivu",
+      "tags": ["sans gluten"],
+      "image": "https://images.unsplash.com/photo-1604908554007-55b999c9ddf3?q=80&w=1200&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505575972945-2805f28f3979?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "description": "Farine fine, idéale pour foufou et pâtisserie.",
+      "ingredients": "Manioc",
+      "reviews": [ { "author": "Nora", "stars": 5, "text": "Qualité au top." } ]
+    },
+    {
+      "id": "part-cond-001",
+      "name": "Sauce Piment Vert",
+      "price": 2.9,
+      "stock": 30,
+      "category": "Produits partenaires",
+      "certified": false,
+      "rating": 4.2,
+      "origin": "Bukavu",
+      "producer": "Maison Piment",
+      "tags": ["épices"],
+      "image": "https://images.unsplash.com/photo-1604908177077-8f68b86cda03?q=80&w=1200&auto=format&fit=crop",
+      "gallery": [],
+      "description": "Piment frais broyé, relevé et parfumé.",
+      "ingredients": "Piment vert, ail, huile"
+    },
+    {
+      "id": "panier-famille-001",
+      "name": "Panier Famille – Semaine",
+      "price": 24.0,
+      "stock": 8,
+      "category": "Paniers thématiques",
+      "certified": true,
+      "rating": 4.7,
+      "origin": "Goma",
+      "producer": "Sélection GALA",
+      "tags": ["famille", "local"],
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200&auto=format&fit=crop",
+      "gallery": [],
+      "description": "Un assortiment équilibré pour 4 personnes.",
+      "ingredients": "Fruits, légumes, céréales"
+    },
+    {
+      "id": "panier-sport-001",
+      "name": "Panier Sport & Protéines",
+      "price": 29.0,
+      "stock": 15,
+      "category": "Paniers thématiques",
+      "certified": true,
+      "rating": 4.5,
+      "origin": "Goma",
+      "producer": "Sélection GALA",
+      "tags": ["protéiné"],
+      "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop",
+      "gallery": [],
+      "description": "Idéal pour la récupération après l’effort.",
+      "ingredients": "Légumineuses, céréales, noix"
+    }
+  ]
+}

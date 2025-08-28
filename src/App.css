@@ -1,0 +1,32 @@
+/* Reset global des marges et paddings */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Optionnel : définir une police de base et une hauteur de ligne */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, sans-serif;
+  line-height: 1.5;
+  background-color: #fff; /* ou une autre couleur selon besoin */
+  color: #000; /* couleur texte par défaut */
+}
+
+/* Supprimer les styles par défaut des listes */
+ul, ol {
+  list-style: none;
+}
+
+/* Supprimer les styles par défaut des liens */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Supprimer le focus outline par défaut (optionnel, à gérer avec accessibilité) */
+:focus {
+  outline: none;
+}

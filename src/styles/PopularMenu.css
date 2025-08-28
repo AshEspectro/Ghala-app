@@ -1,0 +1,137 @@
+/* = Popular menu section
+-------------------------------------------------- */
+section.popular-menu-section {
+  /* padding: 100px 0 80px; */
+  background: #111 url("/banners/ban1.jpg") center center no-repeat;
+  background-size: cover;
+}
+
+@media 
+  all and (-webkit-min-device-pixel-ratio: 1.5), 
+  all and (-o-min-device-pixel-ratio: 3/2), 
+  all and (min--moz-device-pixel-ratio: 1.5), 
+  all and (min-device-pixel-ratio: 1.5),
+  (-webkit-min-device-pixel-ratio: 2), 
+  (min-resolution: 192dpi) {
+  section.popular-menu-section {
+    background: #111 url("/banners/ban1@2x.jpg") center center no-repeat;
+    background-size: cover;
+  }
+}
+
+/* Masquer scrollbar partout */
+.popular-menu-box::-webkit-scrollbar {
+  display: none;
+}
+.popular-menu-box {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+@media (max-width: 768px) {
+  .popular-menu-post {
+    width: 90vw !important;
+    margin: 0 auto;
+  }
+
+  .pagination-dots {
+    display: flex !important;
+  }
+
+  /* Optionnel : cacher les boutons navigation sur petit écran */
+  /* section.popular-menu-section > .container > button {
+    display: none;
+  } */
+}
+
+section.popular-menu-section .popular-menu-box {
+  margin: 0 -15px;
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 20px;
+}
+
+section.popular-menu-section .popular-menu-post {
+  margin: 0 15px;
+  padding: 15px 30px 40px;
+  background: #fafafa;
+  text-align: center;
+  flex: 0 0 auto;
+  width: min(90%, 300px);
+  scroll-snap-align: start;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+section.popular-menu-section .popular-menu-post:hover {
+  transform: scale(1.05);
+}
+
+section.popular-menu-section .popular-menu-post img {
+  width: 100%;
+  height: auto;
+  min-height: 290px;
+  margin-bottom: 30px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+section.popular-menu-section .popular-menu-post h3 {
+  margin-bottom: 5px;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+section.popular-menu-section .popular-menu-post p {
+  padding: 0 20px;
+  margin-bottom: 5px;
+  color: #555;
+  font-size: 1rem;
+  min-height: 3rem; /* pour homogénéité */
+}
+
+section.popular-menu-section .popular-menu-post span.price {
+  color: #838b0d;
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+section.popular-menu-section .popular-menu-post a.button-one {
+  color: #838b0d;
+  background-color: transparent;
+  border: solid 1px #838b0d;
+  padding: 10px 30px;
+  border-radius: 4px; /* corrigé */
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+section.popular-menu-section .popular-menu-post a.button-one:hover {
+  background-color: #838b0d;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  section.popular-menu-section {
+    padding: 0 0 40px;
+    margin: 0;
+  }
+  section.popular-menu-section .popular-menu-box {
+    gap: 20px;
+  }
+  section.popular-menu-section .popular-menu-post {
+    width: 80vw;
+    margin: 0 10px;
+    padding: 15px 20px 30px;
+  }
+  section.popular-menu-section .popular-menu-post p {
+    min-height: auto;
+  }
+}

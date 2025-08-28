@@ -1,0 +1,68 @@
+.testimonial-section {
+    padding: 100px 0;
+    background: #111 url("/upload/banners/ban6.jpg") center center no-repeat;
+    background-size: cover;
+  }
+  
+  .testimonial-box {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .testimonial-post {
+    background: #fff;
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+  
+  .testimonial-post img {
+    max-width: 60px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+  
+  .testimonial-post span {
+    display: block;
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e1e1e1;
+  }
+  
+  .testimonial-post p {
+    font-style: italic;
+    font-size: 18px;
+    color: #23292c;
+  }
+  
+  .testimonial-nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .testimonial-nav button {
+    background: #ea462b;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .testimonial-nav button:hover {
+    background: #c73b24;
+  }
+  
+  @media (max-width: 768px) {
+    .testimonial-post {
+      padding: 20px;
+    }
+  }
+  
